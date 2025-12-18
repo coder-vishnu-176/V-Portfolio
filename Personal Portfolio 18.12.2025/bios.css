@@ -1,0 +1,30 @@
+body{
+    font-family: "Poppins", Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;      
+    justify-content: center;  
+    background-color: rgb(43,42,42);
+}
+
+.main-div{
+    height: 280px;
+    width:600px;
+    border:2px solid #ffebcd;
+    background-color: #ffebcd;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    padding-left:50px;
+    margin: 15px;
+}
+.main-div{
+    max-width: 600px;
+    width: 100%;
+    height: auto;
+}
+.one{
+    font-size: clamp(5px,4vw,23px);
+    width: clamp(50px,4vw,600px);
+}
+

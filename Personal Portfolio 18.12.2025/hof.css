@@ -1,0 +1,30 @@
+.img{
+    height: 220px;
+    width: 350px;
+    border:1px solid lavender;
+}
+.box1{
+    border:2px solid black;
+    border-radius: 10px;
+    width: fit-content;
+}
+.title{
+    color:  #717171;
+    font-size: 28px;
+    border: 1px solid gray;
+    border-radius: 8px;
+    background-color: #fff;
+    margin-left: clamp(150px,4vw,370px);
+}
+body{
+    background-color:#dbf1f5;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+.acc{
+    border-radius: 20px;
+    overflow: hidden;
+}
+.title:hover{
+    background-color: #0077b6;
+    color:#fff;
+}

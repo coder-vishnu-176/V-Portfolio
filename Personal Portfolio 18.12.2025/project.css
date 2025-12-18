@@ -1,0 +1,43 @@
+.img{
+    width: 300px;
+    height: 180px;
+    text-align: center;
+}
+.img{
+    width: 300px;
+    height: 180px;
+    text-align: center;
+}
+
+/* MOBILE: stacked cards, no animation */
+@media (max-width: 991px) {
+  .move-card {
+    animation: none;       /* disable animation */
+    width: 100%;           /* full width on mobile */
+    margin-bottom: 1rem;   /* spacing between cards */
+  }
+}
+
+/* DESKTOP: your existing animation remains */
+@media (min-width: 992px) {
+  .move-card {
+    position: relative;
+    animation: seamlessMove linear infinite;
+    animation-duration: 5s;
+    will-change: transform;
+  }
+
+  /* Different speeds per card (optional) */
+  .row:nth-child(1) .move-card { animation-duration: 30s; }
+  .row:nth-child(2) .move-card { animation-duration: 35s; }
+  .row:nth-child(3) .move-card { animation-duration: 40s; }
+
+  @keyframes seamlessMove {
+    from {
+      transform: translateX(360%); /* start offscreen right */
+    }
+    to {
+      transform: translateX(-360%); /* exit fully offscreen left */
+    }
+  }
+}
